@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/global-video-platforms-registry"><img src="banner.png" width="100%" alt="global-video-platforms-registry — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/global-video-platforms-registry@main/repo-muse.svg" width="100%" alt="Муза global-video-platforms-registry: мастерская КАРТА ЭФИРА, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 82 | 9 | 86 | 2026-11-28 | 1 |
+| 87 | 12 | 100 | 2026-11-30 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# global-video-platforms-registry
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/global-video-platforms-registry"><img src="banner.png" width="100%" alt="global-video-platforms-registry — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # global-video-platforms-registry
 
