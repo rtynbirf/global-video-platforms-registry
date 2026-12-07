@@ -1,0 +1,29 @@
+name: evidence-redaction-guard
+
+on:
+  pull_request:
+    paths:
+      - "evidence/**"
+      - "scripts/redact_evidence.py"
+      - "tests/test_redact_evidence.py"
+      - ".github/workflows/evidence-redaction.yml"
+  push:
+    branches: [main]
+    paths:
+      - "evidence/**"
+      - "scripts/redact_evidence.py"
+      - "tests/test_redact_evidence.py"
+      - ".github/workflows/evidence-redaction.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  redaction:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Проверка тестов санитайзера
+        run: python3 -m unittest discover -s tests -p 'test_redact_evidence.py' -v
+      - name: Запрет публикации незакрашенных приватных данных
+        run: python3 scripts/redact_evidence.py --check
