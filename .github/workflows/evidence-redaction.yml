@@ -24,6 +24,6 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Проверка тестов санитайзера
-        run: python3 -m unittest tests/test_redact_evidence.py -v
+        run: python3 -m unittest discover -s tests -p 'test_redact_evidence.py' -v
       - name: Запрет публикации незакрашенных приватных данных
         run: python3 scripts/redact_evidence.py --check
